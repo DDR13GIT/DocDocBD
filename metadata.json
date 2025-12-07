@@ -1,0 +1,7 @@
+{
+  "name": "MediMatch BD",
+  "description": "AI-powered doctor recommendation app for Bangladesh using Gemini to map symptoms to specialists.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
